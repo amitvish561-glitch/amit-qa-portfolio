@@ -3,7 +3,7 @@ import { useState } from "react";
 import { Terminal, Play, Check, RotateCw, CircleDashed, X } from "lucide-react";
 const tests = [
   [
-    "Project navigation",
+    "Projects link target",
     () =>
       document.querySelector('a[href="#projects"]') &&
       document.querySelector("#projects"),
@@ -18,14 +18,14 @@ const tests = [
     },
   ],
   [
-    "Contact email",
+    "Email link format",
     () =>
       /^mailto:[^@]+@[^@]+\.[a-z]+$/i.test(
         document.querySelector('a[href^="mailto:"]')?.getAttribute("href"),
       ),
   ],
   [
-    "Mobile viewport",
+    "Mobile viewport tag",
     () =>
       document
         .querySelector('meta[name="viewport"]')
@@ -56,7 +56,7 @@ export default function Demo() {
       </div>
       <div className="panel">
         <div className="cmd">
-          <b>❯</b> run portfolio checks
+          <b>❯</b> Portfolio checks
           <span className="cursor" />
         </div>
         {tests.map(([name], i) => {
@@ -87,7 +87,7 @@ export default function Demo() {
               ? "Running…"
               : results.length
                 ? results.filter(Boolean).length + " / 4 passed"
-                : "4 browser checks"}
+                : "4 checks ready"}
           </span>
           <button disabled={busy} onClick={start}>
             {results.length ? (

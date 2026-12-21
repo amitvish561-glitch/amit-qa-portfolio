@@ -1,191 +1,373 @@
 import {
   ArrowUpRight,
   ArrowDown,
+  ArrowUp,
   MapPin,
-  MonitorPlay,
+  Mail,
+  Plus,
+  Check,
+  Monitor,
   CalendarDays,
   ShoppingBag,
-  ArrowUp,
-  Mail,
+  CodeXml,
+  ClipboardCheck,
+  Database,
+  Bug,
+  PanelsTopLeft,
+  Wrench,
 } from "lucide-react";
 import Demo from "./demo";
-const work = [
+const linkedin = "https://www.linkedin.com/in/amit-sanjayvishwakarma/";
+const github = "https://github.com/amitvish561-glitch";
+const email = "vishwakarmaav2001@gmail.com";
+const projects = [
   [
-    MonitorPlay,
+    Monitor,
     "Screenova for Digital Signage",
-    "I tested how users create, edit, search for and delete records in UAT. I checked navigation, dropdowns, table filters and form controls across the application.",
+    "I tested how users create, edit and delete records in the UAT environment. I also checked whether search results and filters reflected those changes.",
     ["UAT", "Regression", "Selenium"],
+    "Rename a record, save it and search for its new name.",
+    "The renamed record appears once. Its other fields stay unchanged.",
   ],
   [
     CalendarDays,
     "Screenova for Meeting",
-    "I checked meeting forms and navigation, then turned recurring scenarios into reusable regression checks. I used XPath and CSS selectors to locate controls.",
-    ["Web UI", "XPath", "Automation"],
+    "I tested meeting forms and navigation, then wrote reusable regression scenarios. I used XPath and CSS selectors to locate form controls.",
+    ["Web UI", "XPath", "CSS selectors"],
+    "Leave a required field empty and try to save a meeting.",
+    "The form identifies the missing field and prevents submission.",
   ],
   [
     ShoppingBag,
-    "E-commerce Platform Testing",
-    "I designed and ran manual tests from registration to order tracking, covering product filters, wishlists, cart updates, checkout and payment.",
-    ["Manual QA", "Test cases", "Defect tracking"],
+    "E-commerce checkout",
+    "I designed and ran manual tests for the shopping journey, from account registration and product search to payment and order tracking.",
+    ["Manual QA", "End-to-end", "Checkout"],
+    "Change an item’s quantity in the cart, then go to checkout.",
+    "Checkout shows the updated quantity and recalculated subtotal.",
   ],
 ];
 const skills = [
   [
+    ClipboardCheck,
     "Manual testing",
-    "Functional, regression, smoke, sanity, integration, UAT, UI, end-to-end and cross-browser testing",
+    "Functional, regression, smoke, sanity, integration, cross-browser and user acceptance testing (UAT)",
   ],
   [
-    "Automation",
-    "Selenium WebDriver, ChromeDriver, Java, Flutter, Dart, TestNG, JUnit, Maven and Page Object Model",
+    CodeXml,
+    "Test automation",
+    "Selenium WebDriver, Java, TestNG, JUnit, Maven, Page Object Model, Flutter and Dart",
   ],
   [
-    "Web and locators",
-    "HTML, CSS, JavaScript, Chrome DevTools, DOM inspection, XPath and CSS selectors",
+    PanelsTopLeft,
+    "Browser testing",
+    "Chrome DevTools, DOM inspection, XPath, CSS selectors, HTML, CSS and JavaScript",
   ],
   [
-    "Databases and code",
-    "SQL, MySQL, Oracle SQL, CRUD validation and basic Python",
+    Database,
+    "Data validation",
+    "SQL queries and checks for create, read, update and delete operations in MySQL and Oracle",
   ],
   [
-    "Test management",
-    "Test design, execution, defect reporting, retesting, Jira, TestRail, Bugzilla and TestLink",
+    Bug,
+    "Defect tracking",
+    "Test cases, reproduction steps, defect reports and retesting with Jira, TestRail, Bugzilla and TestLink",
   ],
   [
+    Wrench,
     "Development tools",
-    "Git, GitHub, VS Code, Eclipse, IntelliJ IDEA, Agile, Scrum, SDLC and STLC",
+    "Git, GitHub, VS Code, Eclipse, IntelliJ IDEA, ChromeDriver and basic Python scripting",
   ],
 ];
-const jobs = [
-  [
-    "Jul 2026 – Present",
-    "QA Analyst",
-    "Mumbai, Maharashtra",
-    "I test web workflows manually and with automation, inspect UI elements, report defects and retest fixes during regression cycles.",
-  ],
-  [
-    "May 2025 – Sep 2025",
-    "Software Testing Virtual Intern",
-    "TechNest Intern · Remote",
-    "I ran manual and automated tests using Selenium WebDriver, Java and TestNG. I documented defects in Jira and contributed to test plans, smoke tests and regression checks.",
-  ],
-];
+function Illustration() {
+  return (
+    <svg
+      viewBox="0 0 520 455"
+      className="art"
+      aria-hidden="true"
+      fill="none"
+      stroke="#142546"
+      strokeWidth="3.5"
+      strokeLinejoin="round"
+      strokeLinecap="round"
+    >
+      <defs>
+        <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
+          <circle cx="4" cy="4" r="1.5" stroke="none" fill="#829ff2" />
+        </pattern>
+      </defs>
+      <circle cx="265" cy="226" r="205" stroke="none" fill="#e0eaff" />
+      <path
+        fill="url(#dots)"
+        stroke="none"
+        d="M21 229h150v128H21zM336 32h122v115H336z"
+      />
+      <path
+        d="M27 181Q-6 74 243 40T484 290Q440 439 181 413"
+        stroke="#7498e9"
+        strokeDasharray="5 10"
+        strokeWidth="2"
+      />
+      <g transform="rotate(-7 254 220)">
+        <rect x="74" y="95" width="354" height="255" rx="19" fill="#132647" />
+        <rect x="65" y="84" width="354" height="255" rx="19" fill="white" />
+        <path d="M65 132v-29q0-19 19-19h316q19 0 19 19v29Z" fill="#3565fa" />
+        {[90, 108, 126].map((x) => (
+          <circle key={x} cx={x} cy="108" r="5" fill="white" stroke="none" />
+        ))}
+        <path stroke="white" d="M360 108h33" />
+        <rect
+          x="88"
+          y="155"
+          width="110"
+          height="159"
+          rx="10"
+          stroke="none"
+          fill="#ecf2ff"
+        />
+        {[180, 226, 272].map((y, i) => (
+          <g key={y}>
+            <rect
+              x="100"
+              y={y - 9}
+              width="21"
+              height="21"
+              rx="5"
+              fill={i === 2 ? "white" : "#70ebbf"}
+              strokeWidth="2"
+            />
+            {i < 2 && <path d={"M105 " + y + "l4 5 8-9"} strokeWidth="2.5" />}
+            <path d={"M133 " + y + "h48"} stroke="#8599bf" strokeWidth="7" />
+          </g>
+        ))}
+        <path
+          d="M223 167h140m-140 31h90m-90 104h140"
+          stroke="#cddaf5"
+          strokeWidth="10"
+        />
+      </g>
+      <g transform="rotate(-11 410 89)">
+        <rect x="366" y="54" width="96" height="76" rx="18" fill="#142546" />
+        <rect x="361" y="48" width="96" height="76" rx="18" fill="#71efbf" />
+        <path d="M388 84l15 16 28-30" strokeWidth="9" />
+      </g>
+      <path d="M356 302l32 31" strokeWidth="24" />
+      <path d="M384 326l76 75" strokeWidth="42" />
+      <path d="M384 326l76 75" stroke="#3665fb" strokeWidth="34" />
+      <path d="M386 316l73 72" stroke="#88aaff" strokeWidth="5" />
+      <circle cx="293" cy="242" r="99" fill="#173362" />
+      <circle cx="289" cy="236" r="98" fill="#4c7aff" />
+      <circle cx="289" cy="236" r="81" fill="#f2fbff" />
+      <path d="M225 219q8-34 45-46" stroke="#bddfff" strokeWidth="8" />
+      <g transform="rotate(15 289 236)" strokeWidth="5">
+        <path d="M274 202l-9-13m39 13 9-13m-50 38-17-11v-9m17 34h-21m21 14-17 10v10m69-48 17-11v-9m-17 34h21m-21 14 17 10v10" />
+        <circle cx="289" cy="216" r="18" fill="#132647" />
+        <rect x="262" y="216" width="54" height="60" rx="24" fill="#ff955c" />
+        <path d="M289 233v42" />
+      </g>
+      <g transform="rotate(8 104 334)">
+        <rect x="40" y="300" width="126" height="72" rx="16" fill="#142546" />
+        <rect x="35" y="294" width="126" height="72" rx="16" fill="white" />
+        <path
+          d="M74 317l-15 13 15 13m48-26 15 13-15 13m-17-32-14 38"
+          stroke="#2855ef"
+          strokeWidth="6"
+        />
+      </g>
+      <path d="M60 44l6 22 21 6-21 6-6 22-6-22-21-6 21-6Z" fill="#ffbd55" />
+      <path
+        d="M473 188v27m-13-14h26M206 383v24m-12-12h24"
+        stroke="#3465fa"
+        strokeWidth="5"
+      />
+    </svg>
+  );
+}
+function Project({ data, index }) {
+  const [Icon, title, desc, tags, step, result] = data;
+  return (
+    <article>
+      <div className={"cover cover" + index} aria-hidden="true">
+        <div className="mock">
+          <div className="toolbar">● ● ●</div>
+          <div className="screen">
+            <Icon size={36} />
+            <div className="lines">
+              <i />
+              <i />
+              <i />
+            </div>
+          </div>
+        </div>
+        <span>
+          <Check size={22} strokeWidth={3} />
+        </span>
+      </div>
+      <div className="copy">
+        <div className="tags">
+          {tags.map((t) => (
+            <span key={t}>{t}</span>
+          ))}
+        </div>
+        <h3>{title}</h3>
+        <p>{desc}</p>
+        <details>
+          <summary>
+            Sample test case <Plus size={18} />
+          </summary>
+          <p>
+            <strong>Steps</strong> {step}
+          </p>
+          <p>
+            <strong>Expected result</strong> {result}
+          </p>
+        </details>
+      </div>
+    </article>
+  );
+}
 export default function Home() {
   return (
     <>
       <header id="top">
         <nav>
           <a className="logo" href="#top" aria-label="Amit Vishwakarma home">
-            AV<b>.</b>
+            AV<span>.</span>
           </a>
           <div className="links">
-            {["About", "Projects", "Skills", "Experience"].map((s) => (
-              <a key={s} href={"#" + s.toLowerCase()}>
-                {s}
+            {["About", "Projects", "Experience", "Skills"].map((t) => (
+              <a key={t} href={"#" + t.toLowerCase()}>
+                {t}
               </a>
             ))}
           </div>
-          <a className="outline" href="#contact">
-            Contact me <ArrowUpRight size={17} />
+          <a className="dark" href="#contact">
+            Get in touch <ArrowUpRight size={17} />
           </a>
         </nav>
       </header>
       <main>
         <section id="about">
-          <div className="hero">
+          <div className="wrap hero">
             <div>
               <div className="status">
                 <i />
-                Open to QA opportunities
+                Open to QA roles
               </div>
               <h1>
-                Amit
-                <br />
-                Vishwakarma<b>.</b>
+                Amit <br />
+                Vishwakarma<span>.</span>
               </h1>
               <div className="role">
-                QA Analyst <span />
-                <MapPin size={17} /> Mumbai, India
+                QA Analyst <em>•</em> Manual &amp; Automation Testing
               </div>
               <p>
-                I test web applications by hand and automate repeat checks with
-                Selenium WebDriver. I focus on the steps where users can get
-                stuck, from login to checkout.
+                I test web applications, document bugs and automate regression
+                checks with Selenium WebDriver. My work covers digital signage,
+                meeting management and online shopping.
               </p>
               <div className="actions">
                 <a className="primary" href="#projects">
                   View projects <ArrowDown size={18} />
                 </a>
-                <a href="https://www.linkedin.com/in/amit-sanjayvishwakarma/">
+                <a className="plain" href={linkedin}>
                   LinkedIn <ArrowUpRight size={17} />
                 </a>
               </div>
-            </div>
-            <Demo />
-          </div>
-        </section>
-        <section id="projects">
-          <small>01 / PROJECTS</small>
-          <h2>Selected work</h2>
-          <div className="grid">
-            {work.map(([Icon, title, body, tags]) => (
-              <article key={title}>
-                <Icon size={28} />
-                <h3>{title}</h3>
-                <p>{body}</p>
-                <div className="tags">
-                  {tags.map((tag) => (
-                    <span key={tag}>{tag}</span>
-                  ))}
-                </div>
-              </article>
-            ))}
-          </div>
-        </section>
-        <section id="skills">
-          <small>02 / SKILLS</small>
-          <h2>Testing toolkit</h2>
-          <div className="grid">
-            {skills.map(([title, body]) => (
-              <div key={title}>
-                <h3>{title}</h3>
-                <p>{body}</p>
+              <div className="location">
+                <MapPin size={16} /> Mumbai, India
               </div>
+            </div>
+            <Illustration />
+          </div>
+        </section>
+        <section id="projects" className="wrap">
+          <small>Projects</small>
+          <h2>What I’ve tested</h2>
+          <div className="cards">
+            {projects.map((data, i) => (
+              <Project key={data[1]} data={data} index={i} />
             ))}
           </div>
         </section>
         <section id="experience">
-          <small>03 / EXPERIENCE</small>
-          <h2>Career timeline</h2>
-          {jobs.map(([date, role, place, body]) => (
-            <div className="job" key={role}>
-              <code>{date}</code>
-              <div>
-                <h3>{role}</h3>
-                {place}
-                <p>{body}</p>
-              </div>
+          <div className="wrap split">
+            <div>
+              <small>Experience</small>
+              <h2>My QA roles</h2>
             </div>
-          ))}
+            <div className="timeline">
+              {[
+                [
+                  "Jul 2026 – Present",
+                  "QA Analyst",
+                  "Mumbai, India",
+                  "I write and run test cases for web applications, reproduce defects and document the steps for developers. After a fix, I retest the affected workflow and run regression checks.",
+                ],
+                [
+                  "May 2025 – Sep 2025",
+                  "Software Testing Intern",
+                  "TechNest Intern · Remote",
+                  "I ran manual tests and automated browser checks with Java, Selenium WebDriver and TestNG. I logged defects in Jira and helped prepare test plans for smoke and regression testing.",
+                ],
+              ].map(([date, title, place, body]) => (
+                <div className="job" key={date}>
+                  <time>{date}</time>
+                  <h3>{title}</h3>
+                  {place}
+                  <p>{body}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+        <section id="skills" className="wrap">
+          <small>Skills</small>
+          <h2>Methods and tools</h2>
+          <div className="skills">
+            {skills.map(([Icon, title, body]) => (
+              <div key={title}>
+                <Icon size={25} />
+                <h3>{title}</h3>
+                <p>{body}.</p>
+              </div>
+            ))}
+          </div>
+        </section>
+        <section className="wrap split lab" id="demo">
+          <div>
+            <small>Interactive demo</small>
+            <h2>Test this page</h2>
+            <p>
+              Run four quick checks in your browser. They verify the projects
+              link, section IDs, email link format and mobile viewport setting.
+            </p>
+          </div>
+          <Demo />
         </section>
         <section id="contact">
-          <small>04 / CONTACT</small>
-          <h2>Let’s talk QA.</h2>
-          <p>I’m open to manual and automation testing roles.</p>
-          <div className="actions">
-            <a className="primary" href="mailto:vishwakarmaav2001@gmail.com">
-              <Mail size={17} />
-              vishwakarmaav2001@gmail.com
-            </a>
-            <a href="https://github.com/amitvish561-glitch">
-              GitHub <ArrowUpRight size={16} />
-            </a>
-            <a href="https://www.linkedin.com/in/amit-sanjayvishwakarma/">
-              LinkedIn <ArrowUpRight size={16} />
-            </a>
+          <div className="wrap">
+            <small>Contact</small>
+            <h2>Hiring a QA analyst?</h2>
+            <p>
+              I’m based in Mumbai and open to manual and automation testing
+              roles.
+            </p>
+            <div className="actions">
+              <a className="primary" href={"mailto:" + email}>
+                <Mail size={18} />
+                {email}
+              </a>
+              <a href={linkedin}>
+                LinkedIn <ArrowUpRight size={16} />
+              </a>
+              <a href={github}>
+                GitHub <ArrowUpRight size={16} />
+              </a>
+            </div>
           </div>
         </section>
       </main>
-      <footer>
+      <footer className="wrap">
         © {new Date().getFullYear()} Amit Vishwakarma
         <a href="#top">
           Back to top <ArrowUp size={16} />
