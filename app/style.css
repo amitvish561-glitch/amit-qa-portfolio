@@ -632,3 +632,475 @@ footer.wrap {
     scroll-behavior: smooth;
   }
 }
+
+/* Night sky and animated inspection scene */
+:root {
+  --blue: #5a41df;
+  --ink: #171935;
+  --tint: #f4f3ff;
+}
+header,
+#about,
+#contact {
+  background: #0b0e26;
+  color: white;
+}
+header {
+  border-color: #ffffff1f;
+}
+header nav {
+  padding-right: 52px;
+}
+.logo span,
+.links a:hover {
+  color: #89daff;
+}
+.links a {
+  position: relative;
+}
+.links a:after {
+  content: "";
+  position: absolute;
+  bottom: -8px;
+  width: 100%;
+  height: 2px;
+  background: #9f8dff;
+  transform: scaleX(0);
+  transition: transform 0.3s;
+}
+.links a:hover:after,
+.links a:focus-visible:after {
+  transform: scaleX(1);
+}
+.dark,
+.plain,
+.motion {
+  background: #ffffff0c;
+  border: 1px solid #ffffff35;
+  color: white;
+}
+.motion {
+  position: absolute;
+  top: 22px;
+  right: max(6%, calc((100% - 1140px) / 2));
+  z-index: 3;
+  border-radius: 50%;
+  height: 38px;
+  width: 38px;
+  justify-content: center;
+  padding: 0;
+  box-shadow: none;
+}
+#about {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background:
+    radial-gradient(
+      ellipse 49% 82% at 76% 50%,
+      #473599 0%,
+      #252058 48%,
+      transparent 93%
+    ),
+    linear-gradient(120deg, #0b0e26, #101439);
+}
+#about:before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(#cceaff99 1px, transparent 1.5px) 11px 27px/107px 121px,
+    radial-gradient(#fff8 1px, transparent 1.6px) 10px 6px/163px 79px;
+  mask-image: linear-gradient(90deg, transparent 28%, #000);
+  z-index: -1;
+}
+.waves {
+  position: absolute;
+  width: 110%;
+  height: 33%;
+  bottom: -4%;
+  left: -5%;
+  opacity: 0.32;
+  z-index: -1;
+  pointer-events: none;
+}
+.hero {
+  padding: 78px 0 98px;
+}
+.status {
+  color: #90f7d5;
+  display: inline-flex;
+  border-radius: 40px;
+  padding: 7px 13px;
+  background: #28e8ad10;
+  border: 1px solid #47ffcb38;
+  font-size: 13px;
+}
+.status i {
+  background: #62f9ca;
+  box-shadow: 0 0 12px #60ffd4;
+}
+h1 span {
+  color: transparent;
+  display: inline-block;
+  padding: 0 0.08em 0.08em 0;
+  background: linear-gradient(
+    104deg,
+    #8aeaff,
+    #aca2ff 32%,
+    #f19aff 56%,
+    #9fb2ff 78%,
+    #8aeaff
+  );
+  background-size: 200% 100%;
+  background-clip: text;
+  -webkit-background-clip: text;
+}
+.role {
+  color: #f7f6ff;
+}
+.role em {
+  color: #b3a0ff;
+}
+.hero p,
+.location {
+  color: #c4c8e3;
+}
+.primary {
+  background: linear-gradient(112deg, #5246e9, #8741e6);
+  box-shadow: 0 8px 32px #6c48fb55;
+}
+.hero .primary:hover,
+.plain:hover,
+.dark:hover,
+.motion:hover {
+  background: #6653dc;
+  color: white;
+}
+.stage {
+  perspective: 900px;
+  position: relative;
+}
+.stage:before {
+  content: "";
+  position: absolute;
+  inset: 14%;
+  border-radius: 50%;
+  box-shadow: 0 0 90px 20px #8168ff80;
+}
+.art {
+  position: relative;
+  transform: rotateX(var(--y, 0deg)) rotateY(var(--x, 0deg));
+  transition: transform 0.45s ease-out;
+  filter: drop-shadow(0 18px 16px #09083655);
+  overflow: visible;
+}
+.shine,
+.bug {
+  transform-origin: center;
+  transform-box: fill-box;
+}
+.scan {
+  filter: drop-shadow(0 0 4px #4b77ff);
+}
+#projects {
+  padding-top: 72px;
+}
+.cover {
+  height: 190px;
+  background: linear-gradient(130deg, #5146dc, #9484ff);
+  color: #5247cc;
+}
+.cover1 {
+  background: linear-gradient(120deg, #006d82, #39cdb0);
+  color: #00726d;
+}
+.cover2 {
+  background: linear-gradient(120deg, #b33b74, #ff986e);
+  color: #b5405e;
+}
+.cover:before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: repeating-radial-gradient(
+    circle at 80% 90%,
+    transparent 0 16px,
+    #fff3 17px,
+    transparent 18px
+  );
+}
+.cover span {
+  background: #191938;
+}
+article {
+  transition:
+    transform 0.35s,
+    box-shadow 0.35s;
+}
+article:hover,
+article:focus-within {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px #2e19681c;
+}
+.mock,
+summary svg,
+.actions svg,
+.skills svg {
+  transition: transform 0.4s;
+}
+article:hover .mock,
+article:focus-within .mock {
+  transform: scale(1.08) rotate(0deg);
+}
+.actions a:hover svg {
+  transform: translate(2px, -2px);
+}
+.skills > div {
+  border: 1px solid #e4e3f4;
+  border-radius: 18px;
+  padding: 24px;
+  background: linear-gradient(145deg, #f7f6ff, white);
+  transition: border-color 0.25s;
+}
+.skills > div:hover {
+  border-color: #a296ff;
+}
+.skills > div:hover svg {
+  transform: rotate(-10deg) scale(1.15);
+}
+.skills {
+  gap: 20px;
+}
+.skills svg {
+  background: #e8e5ff;
+  border-radius: 12px;
+  padding: 10px;
+  width: 46px;
+  height: 46px;
+}
+#contact {
+  background:
+    radial-gradient(ellipse at right bottom, #492488, transparent 70%), #101333;
+}
+aside {
+  background: #141331;
+  box-shadow: 0 16px 48px #38218b2b;
+}
+.bar {
+  background: #2c2757;
+}
+@keyframes drift {
+  50% {
+    transform: translateY(-13px);
+  }
+}
+@keyframes search {
+  0%,
+  100% {
+    transform: translate(0);
+  }
+  29% {
+    transform: translate(-34px, 8px);
+  }
+  68% {
+    transform: translate(14px, -17px);
+  }
+}
+@keyframes twinkle {
+  50% {
+    transform: rotate(60deg) scale(0.68);
+  }
+}
+@keyframes detect {
+  0%,
+  100% {
+    transform: translateY(-46px);
+    opacity: 0;
+  }
+  24%,
+  76% {
+    opacity: 0.8;
+  }
+  50% {
+    transform: translateY(45px);
+    opacity: 0.2;
+  }
+}
+@keyframes enter {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes glow {
+  50% {
+    background-position: 100% 50%;
+  }
+}
+@keyframes orbit {
+  to {
+    stroke-dashoffset: -150;
+  }
+}
+@keyframes ribbon {
+  50% {
+    transform: translateX(4%) scaleY(0.78);
+    opacity: 0.48;
+  }
+}
+@keyframes blink {
+  50% {
+    box-shadow: 0 0 0 6px #60ffd422;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .hero > div:first-child > * {
+    animation: enter 0.65s backwards;
+  }
+  .hero h1 {
+    animation-delay: 0.09s;
+  }
+  .hero .role {
+    animation-delay: 0.17s;
+  }
+  .hero p {
+    animation-delay: 0.25s;
+  }
+  .hero .actions,
+  .hero .location {
+    animation-delay: 0.34s;
+  }
+  .stage {
+    animation: enter 0.85s 0.13s backwards;
+  }
+  h1 span {
+    animation: glow 8s ease-in-out infinite;
+  }
+  .status i {
+    animation: blink 2.5s infinite;
+  }
+  .waves {
+    animation: ribbon 9s ease-in-out infinite;
+  }
+  .lens {
+    animation: search 7s ease-in-out infinite;
+  }
+  .scan {
+    animation: detect 3.5s ease-in-out infinite;
+  }
+  .badge,
+  .codeBox {
+    animation: drift 4s ease-in-out infinite;
+  }
+  .codeBox {
+    animation-delay: -2s;
+  }
+  .shine {
+    animation: twinkle 5s ease-in-out infinite;
+  }
+  .orbit {
+    animation: orbit 14s linear infinite;
+  }
+  .reveal:not(.shown) {
+    opacity: 0;
+    translate: 0 26px;
+  }
+  .reveal.shown {
+    transition:
+      opacity 0.6s,
+      translate 0.6s,
+      transform 0.35s,
+      box-shadow 0.35s;
+  }
+  .cards article:nth-child(2).shown {
+    transition-delay: 0.09s, 0.09s, 0s, 0s;
+  }
+  .cards article:nth-child(3).shown {
+    transition-delay: 0.18s, 0.18s, 0s, 0s;
+  }
+  details[open] p {
+    animation: enter 0.3s;
+  }
+}
+.paused * {
+  animation: none !important;
+  transition: none !important;
+  scroll-behavior: auto;
+}
+.paused .art {
+  transform: none;
+}
+.paused .scan {
+  display: none;
+}
+.paused .reveal {
+  opacity: 1;
+  translate: none;
+}
+html.paused {
+  scroll-behavior: auto;
+}
+@media (prefers-reduced-motion: reduce) {
+  .motion,
+  .scan {
+    display: none;
+  }
+  .art {
+    transform: none;
+  }
+  * {
+    transition: none !important;
+  }
+}
+@media (max-width: 950px) {
+  .links {
+    gap: 15px;
+  }
+  .links a {
+    font-size: 13px;
+  }
+}
+@media (max-width: 760px) {
+  header nav {
+    padding-right: 0;
+  }
+  .dark {
+    margin-right: 47px;
+  }
+  .motion {
+    top: 16px;
+    right: 5.5%;
+    width: 36px;
+    height: 36px;
+  }
+  .links {
+    gap: 4px;
+  }
+  .links a {
+    font-size: clamp(11px, 3.15vw, 13px);
+  }
+  .hero {
+    padding: 38px 0 40px;
+  }
+  .stage {
+    width: 100%;
+  }
+  #about {
+    background:
+      radial-gradient(ellipse 85% 45% at 55% 79%, #433792, transparent), #0b0e26;
+  }
+  .waves {
+    height: 20%;
+  }
+  .skills {
+    gap: 14px;
+  }
+  .skills > div {
+    padding: 18px;
+  }
+}
